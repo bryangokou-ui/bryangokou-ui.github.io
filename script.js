@@ -4,7 +4,7 @@
  * ou mise à jour de votre profil LinkedIn.
  */
 const SITE_CONFIG = {
-  githubRepoUrl: "",
+  githubRepoUrl: "https://github.com/bryangokou-ui/HealthData-Pipeline",
   linkedinUrl: "",
 };
 
