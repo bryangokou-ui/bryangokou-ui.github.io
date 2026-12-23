@@ -3,339 +3,411 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GOKOU Bryan Adonys — Santé publique &amp; Analyse de données</title>
+  <title>GOKOU Bryan Adonys — Vidéos IA, Sites Web &amp; Solutions Numériques</title>
   <meta
     name="description"
-    content="Portfolio personnel de GOKOU Bryan Adonys, étudiant en Licence 3 Santé publique et surveillance épidémiologique (ENATSE, Bénin), candidat au PIIA Data Engineering & Cloud Infrastructure."
+    content="Portfolio de GOKOU Bryan Adonys (Parakou, Bénin) : création de vidéos IA pour vos réseaux, sites web et applications utiles, prototypage de jeux vidéo et accompagnement pratique à l'IA."
   />
-  <meta property="og:title" content="GOKOU Bryan Adonys — Portfolio" />
+  <meta property="og:title" content="GOKOU Bryan Adonys — Portfolio Professionnel" />
   <meta
     property="og:description"
-    content="Étudiant en santé publique | Analyse et gestion des données. Découvrez le projet pédagogique HealthData Pipeline et le CV."
+    content="Découvrez mes réalisations : vidéos IA, sites web et applications (LoyerFacile, MonAddition, Chasseur d'Image), prototype de jeu Nambara et données de santé."
   />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
 
-  <header class="site-header">
+  <header class="site-header" id="site-header">
     <div class="container header-inner">
       <a class="brand" href="#accueil">
-        <span class="brand-badge" aria-hidden="true">GB</span>
-        <span>GOKOU Bryan Adonys</span>
+        <span class="brand-mark" aria-hidden="true">GB</span>
+        <span class="brand-text">
+          <strong>GOKOU Bryan Adonys</strong>
+          <small>Parakou, Bénin</small>
+        </span>
       </a>
 
       <button
         class="menu-toggle"
+        id="menu-toggle"
         type="button"
         aria-expanded="false"
-        aria-controls="navigation-principale"
-        aria-label="Ouvrir le menu de navigation"
+        aria-controls="main-nav"
+        aria-label="Ouvrir le menu"
       >
-        <span class="menu-bar"></span>
-        <span class="menu-bar"></span>
-        <span class="menu-bar"></span>
+        <span></span>
+        <span></span>
+        <span></span>
       </button>
 
-      <nav id="navigation-principale" class="site-nav" aria-label="Navigation principale">
-        <a href="#accueil">Accueil</a>
+      <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
         <a href="#a-propos">À propos</a>
-        <a href="#formation">Formation</a>
-        <a href="#competences">Compétences</a>
-        <a href="#projet-etl">Projet ETL</a>
-        <a href="#cv">CV</a>
-        <a href="#contact" class="nav-cta">Contact</a>
+        <a href="#domaines">Services</a>
+        <a href="#projets">Réalisations</a>
+        <a href="#videos">Vidéos</a>
+        <a href="#demos">Démos</a>
+        <a href="#initiation-ia">Initiation IA</a>
+        <a href="#contact" class="nav-cta">Me contacter</a>
       </nav>
     </div>
   </header>
 
-  <main id="contenu-principal">
-    <!-- Accueil -->
+  <main id="main-content">
+    <!-- HERO -->
     <section id="accueil" class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Candidature PIIA — Data Engineering &amp; Cloud Infrastructure (AMA)</p>
-          <h1>GOKOU Bryan Adonys</h1>
-          <p class="hero-subtitle">Étudiant en santé publique | Analyse et gestion des données</p>
+          <div class="eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Parakou, Bénin · Disponible pour vos projets
+          </div>
+
+          <h1>
+            Des vidéos IA, des sites web et des
+            <span class="text-gradient">solutions concrètes qui font avancer vos projets</span>.
+          </h1>
+
           <p class="hero-lead">
-            En Licence 3 de santé publique et surveillance épidémiologique à l'ENATSE (Bénin),
-            je développe mes compétences en structuration, traitement et qualité des données afin
-            de relier les enjeux de santé publique à l'ingénierie des données et au Cloud.
+            Je suis <strong>GOKOU Bryan Adonys</strong>. Vous cherchez des vidéos qui attirent
+            des clients sur TikTok et WhatsApp, un site web clair, une application adaptée à
+            votre activité ou un accompagnement simple pour débuter avec l'IA ? Je conçois des
+            réalisations visuelles et numériques pensées pour des résultats concrets.
           </p>
+
           <div class="hero-actions">
-            <a class="btn btn-primary" href="assets/CV_GOKOU_Bryan_Adonys.pdf" download="CV_GOKOU_Bryan_Adonys.pdf">
-              Télécharger mon CV (PDF)
+            <a class="btn btn-primary" href="#contact">Discuter de votre projet</a>
+            <a class="btn btn-secondary" href="#projets">Voir mes réalisations</a>
+            <a class="btn btn-ghost" href="assets/docs/CV_GOKOU_Bryan_Adonys.pdf" download="CV_GOKOU_Bryan_Adonys.pdf">
+              Télécharger mon CV
             </a>
-            <a class="btn btn-secondary" href="#projet-etl">Voir HealthData Pipeline</a>
-            <a class="btn btn-ghost" href="#contact">Me contacter</a>
+          </div>
+
+          <div class="hero-metrics" aria-label="Aperçu du portfolio">
+            <div class="metric-item">
+              <strong id="metric-projects">9</strong>
+              <span>Projets concrets</span>
+            </div>
+            <div class="metric-item">
+              <strong id="metric-videos">16</strong>
+              <span>Vidéos à voir ici</span>
+            </div>
+            <div class="metric-item">
+              <strong>6</strong>
+              <span>Domaines d'action</span>
+            </div>
           </div>
         </div>
 
-        <div class="hero-portrait-card">
-          <img
-            src="assets/portrait.jpg"
-            alt="Portrait de GOKOU Bryan Adonys"
-            width="360"
-            height="420"
-          />
-          <p class="portrait-caption">Bénin • Santé publique &amp; Data</p>
-        </div>
+        <aside class="hero-profile-card">
+          <div class="portrait-frame">
+            <img
+              src="assets/img/portrait.jpg"
+              alt="Portrait de GOKOU Bryan Adonys"
+              width="420"
+              height="500"
+            />
+            <span class="portrait-badge">Parakou, Bénin · ENATSE</span>
+          </div>
+          <div class="profile-card-body">
+            <div class="profile-meta-row">
+              <span>Ce que je crée</span>
+              <strong>Vidéos IA · Sites &amp; Apps · 3D · Data</strong>
+            </div>
+            <div class="profile-meta-row">
+              <span>Réponse rapide</span>
+              <strong>WhatsApp &amp; Email direct</strong>
+            </div>
+            <div class="profile-card-links">
+              <a href="https://wa.me/2290195791136" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              <a href="mailto:bryangokou@gmail.com">Email</a>
+              <a href="https://github.com/bryangokou-ui" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+        </aside>
       </div>
     </section>
 
-    <!-- À propos -->
+    <!-- À PROPOS -->
     <section id="a-propos" class="section">
       <div class="container">
-        <div class="section-heading">
-          <p class="section-kicker">Présentation</p>
-          <h2>À propos</h2>
+        <div class="section-head">
+          <span class="section-kicker">Qui suis-je ?</span>
+          <h2>Un créateur polyvalent, pragmatique et proche du terrain</h2>
+          <p>
+            J'allie sens de l'organisation, maîtrise des outils d'intelligence artificielle et
+            création visuelle pour livrer des projets faciles à comprendre et à utiliser.
+          </p>
         </div>
 
-        <div class="about-grid">
-          <div class="card">
-            <h3>Parcours et démarche</h3>
+        <div class="about-layout">
+          <article class="glass-card about-story">
+            <h3>Ce qui guide mon travail au quotidien</h3>
             <p>
-              Étudiant en santé publique et surveillance épidémiologique, j'ai découvert la valeur
-              concrète des données à travers la conception de questionnaires, la collecte numérique
-              sur le terrain et l'analyse statistique sous R.
+              Basé à <strong>Parakou (Bénin)</strong>, je suis étudiant en <strong>Licence 3 de
+              Santé publique et surveillance épidémiologique à l'ENATSE</strong> (Licence 2 validée,
+              Baccalauréat série D en 2022 et Certificat en gestion de projet). Mes études et mon
+              expérience de terrain avec les données m'ont appris à être rigoureux et fiable.
             </p>
             <p>
-              Cette pratique m'a donné envie d'aller au-delà de l'analyse ponctuelle pour comprendre
-              comment concevoir des flux de données propres, vérifiables et prêts pour l'exploitation.
-            </p>
-          </div>
-
-          <div class="card card-accent">
-            <h3>Centres d'intérêt professionnels</h3>
-            <ul class="tag-list">
-              <li>Data Engineering</li>
-              <li>Data Science</li>
-              <li>Machine Learning</li>
-              <li>Intelligence artificielle</li>
-              <li>Santé numérique</li>
-            </ul>
-            <p class="muted-note">
-              Objectif actuel : intégrer le PIIA Data Engineering &amp; Cloud Infrastructure de l'AMA
-              pour acquérir des bases solides en architecture et traitement de données.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Formation -->
-    <section id="formation" class="section section-alt">
-      <div class="container">
-        <div class="section-heading">
-          <p class="section-kicker">Parcours académique</p>
-          <h2>Formation &amp; certification</h2>
-        </div>
-
-        <div class="timeline">
-          <article class="card timeline-item">
-            <span class="badge">En cours • Licence 2 validée</span>
-            <h3>Licence 3 — Santé publique et surveillance épidémiologique</h3>
-            <p class="institution">
-              École nationale des techniciens supérieurs en santé publique et surveillance épidémiologique (ENATSE), Bénin
+              En parallèle, j'aide des marques, porteurs de projets et activités locales à passer
+              à l'action : produire des vidéos publicitaires par IA qui donnent envie d'acheter,
+              concevoir des applications pratiques en FCFA ou prototyper des expériences 3D.
             </p>
           </article>
 
-          <article class="card timeline-item">
-            <span class="badge badge-neutral">2022</span>
-            <h3>Baccalauréat, série D</h3>
-            <p class="institution">Diplôme de fin d'études secondaires (série scientifique)</p>
-          </article>
-
-          <article class="card timeline-item">
-            <span class="badge badge-neutral">Certification</span>
-            <h3>Certificat en gestion de projet</h3>
-            <p class="institution">Compétences transversales en organisation et suivi d'activités</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Compétences -->
-    <section id="competences" class="section">
-      <div class="container">
-        <div class="section-heading">
-          <p class="section-kicker">Savoir-faire déclarés avec transparence</p>
-          <h2>Compétences &amp; pratiques</h2>
-        </div>
-
-        <div class="skills-grid">
-          <div class="card skill-card">
-            <h3>R</h3>
-            <p class="skill-level">Pratique en analyse statistique</p>
-            <p>Travaux pratiques d'exploration, manipulation et analyse statistique de données.</p>
-          </div>
-          <div class="card skill-card">
-            <h3>KoboToolbox</h3>
-            <p class="skill-level">Questionnaires et collecte numérique</p>
-            <p>Conception de formulaires numériques pour des projets personnels et une demande externe.</p>
-          </div>
-          <div class="card skill-card">
-            <h3>Excel &amp; Power BI</h3>
-            <p class="skill-level">Utilisation (Excel) • Notions / pratique (Power BI)</p>
-            <p>Organisation, préparation tabulaire et restitution exploratoire d'indicateurs.</p>
-          </div>
-          <div class="card skill-card">
-            <h3>SQL &amp; Microsoft Access</h3>
-            <p class="skill-level">Notions</p>
-            <p>Requêtes de base, structuration de tables relationnelles et consultation SQLite.</p>
-          </div>
-          <div class="card skill-card">
-            <h3>Python</h3>
-            <p class="skill-level">Débutant, en apprentissage</p>
-            <p>Initiation appliquée avec pandas, pathlib, sqlite3 et pytest via HealthData Pipeline.</p>
-          </div>
-          <div class="card skill-card">
-            <h3>Collecte &amp; terrain</h3>
-            <p class="skill-level">Pratique de terrain</p>
-            <p>Participation à des activités de collecte et exploitation de données en santé publique.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Projet HealthData Pipeline -->
-    <section id="projet-etl" class="section section-alt">
-      <div class="container">
-        <div class="section-heading">
-          <p class="section-kicker">Projet personnel d'initiation</p>
-          <h2>HealthData Pipeline (ETL Python &amp; SQLite)</h2>
-        </div>
-
-        <div class="project-layout">
-          <div class="card project-main">
-            <p class="project-disclaimer">
-              Projet pédagogique reposant sur un jeu de données sanitaires entièrement fictives (aucune donnée réelle).
-            </p>
-            <h3>Pourquoi ce projet ?</h3>
-            <p>
-              Lors des collectes de terrain ou de la saisie de fiches en santé publique, les fichiers reçus
-              contiennent fréquemment des imperfections : espaces superflus, dates écrites dans différents
-              formats, libellés incohérents, valeurs manquantes, doublons ou âges aberrants. Avant toute
-              analyse statistique sous R ou restitution sur Power BI, il est indispensable de fiabiliser ces données.
-            </p>
-            <p>
-              <strong>HealthData Pipeline</strong> répond à ce besoin concret sous la forme d'un mini-pipeline
-              <strong>ETL</strong> (<em>Extract, Transform, Load</em>) simple à lire et à exécuter sous Windows :
-              il prend un fichier CSV brut hétérogène, applique des règles de nettoyage et de validation
-              documentées, isole les lignes invalides avec leur motif exact, puis alimente une base SQLite
-              réutilisable et un rapport de qualité.
-            </p>
-
-            <h3>Fonctionnement étape par étape</h3>
-            <ol class="etl-steps">
-              <li><strong>Extract</strong> : lecture sécurisée du CSV brut sans modification de la source et vérification des colonnes attendues.</li>
-              <li><strong>Transform</strong> : suppression des lignes vides et doublons exacts, normalisation des espaces/catégories, conversion des dates au format ISO et imputation médiane traçable des âges manquants.</li>
-              <li><strong>Validate</strong> : contrôle des types, de l'unicité de <code>record_id</code> et des plages plausibles ; séparation des lignes invalides dans un CSV dédié avec motif explicite.</li>
-              <li><strong>Load</strong> : chargement transactionnel et idempotent dans SQLite (<code>sqlite3</code>) et export d'un CSV nettoyé.</li>
-              <li><strong>Report</strong> : génération automatique d'un rapport qualité (Markdown &amp; JSON) et d'indicateurs descriptifs (répartition par région, sexe, type de consultation et âge).</li>
-            </ol>
-
-            <div class="project-takeaway">
-              <strong>Apport pédagogique :</strong> ce projet concrétise mes bases en qualité des données,
-              séparation stricte entre données brutes et traitées, reproductibilité et tests automatisés
-              avec <code>pytest</code> dans la continuité de ma candidature au PIIA Data Engineering &amp; Cloud Infrastructure.
+          <div class="about-timeline">
+            <div class="glass-card edu-card">
+              <span class="pill pill-emerald">En cours · L2 validée</span>
+              <h4>Licence 3 — Santé publique &amp; surveillance</h4>
+              <p>ENATSE, Bénin — Collecte numérique, organisation et analyse de données.</p>
+            </div>
+            <div class="glass-card edu-card">
+              <span class="pill pill-amber">Certification</span>
+              <h4>Certificat en gestion de projet</h4>
+              <p>Planification, suivi d'avancement et respect des objectifs.</p>
+            </div>
+            <div class="glass-card edu-card">
+              <span class="pill pill-muted">2022</span>
+              <h4>Baccalauréat série D</h4>
+              <p>Parcours scientifique.</p>
             </div>
           </div>
-
-          <aside class="card project-meta">
-            <h3>Fiche technique</h3>
-            <dl class="meta-list">
-              <div>
-                <dt>Stack</dt>
-                <dd>Python 3.12, pandas, SQLite (<code>sqlite3</code>), pytest</dd>
-              </div>
-              <div>
-                <dt>Jeu d'essai synthétique</dt>
-                <dd>74 lignes brutes → 63 valides chargées, 9 rejets tracés, 2 doublons/vides retirés</dd>
-              </div>
-              <div>
-                <dt>Tests</dt>
-                <dd>7 tests unitaires et d'intégration (<code>pytest</code>)</dd>
-              </div>
-              <div>
-                <dt>Dépôt GitHub</dt>
-                <dd id="github-status-text">Lien configurable (à renseigner après création du dépôt)</dd>
-              </div>
-            </dl>
-
-            <div class="project-links" id="github-link-container">
-              <span class="btn btn-disabled" aria-disabled="true" title="Renseignez l'URL GitHub dans script.js après publication">
-                Dépôt GitHub (à configurer)
-              </span>
-            </div>
-          </aside>
         </div>
       </div>
     </section>
 
-    <!-- Téléchargement CV -->
-    <section id="cv" class="section">
+    <!-- DOMAINES DE CRÉATION -->
+    <section id="domaines" class="section section-alt">
       <div class="container">
-        <div class="card cv-banner">
+        <div class="section-head">
+          <span class="section-kicker">Ce que je peux réaliser pour vous</span>
+          <h2>Mes domaines de création</h2>
+          <p>Des compétences concrètes, illustrées par de vrais projets et des vidéos visionnables directement sur cette page.</p>
+        </div>
+
+        <div class="domains-grid" id="domains-grid"></div>
+      </div>
+    </section>
+
+    <!-- GALERIE DES PROJETS -->
+    <section id="projets" class="section">
+      <div class="container">
+        <div class="section-head section-head-row">
           <div>
-            <p class="section-kicker">Document de candidature</p>
-            <h2>Curriculum Vitae</h2>
+            <span class="section-kicker">Preuves par l'exemple</span>
+            <h2>Mes réalisations</h2>
             <p>
-              Consultez ou téléchargez la version PDF d'une page (format A4, texte sélectionnable)
-              présentant ma formation, mes compétences et mes réalisations.
+              Cliquez sur n'importe quel projet pour voir son fonctionnement, ses visuels, ses vidéos
+              et son niveau d'avancement réel.
             </p>
           </div>
-          <div class="cv-actions">
-            <a class="btn btn-primary" href="assets/CV_GOKOU_Bryan_Adonys.pdf" download="CV_GOKOU_Bryan_Adonys.pdf">
-              Télécharger le CV (PDF)
-            </a>
-            <a class="btn btn-secondary" href="assets/CV_GOKOU_Bryan_Adonys.pdf" target="_blank" rel="noopener noreferrer">
-              Ouvrir dans un onglet
+
+          <div class="filter-bar" id="project-filters" role="tablist" aria-label="Filtrer les projets">
+            <button type="button" class="filter-btn is-active" data-filter="all">Tous</button>
+            <button type="button" class="filter-btn" data-filter="ia-video">IA &amp; Vidéo</button>
+            <button type="button" class="filter-btn" data-filter="web-apps">Web &amp; Apps</button>
+            <button type="button" class="filter-btn" data-filter="jeu-video">Jeu Vidéo</button>
+            <button type="button" class="filter-btn" data-filter="audiovisuel">Audiovisuel</button>
+            <button type="button" class="filter-btn" data-filter="data-sante">Données &amp; Santé</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- GALERIE VIDÉO IA & PRODUCTIONS -->
+    <section id="videos" class="section section-alt">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <span class="section-kicker">Exemples vidéo prêts à regarder</span>
+            <h2>Vidéos IA, Jeu 3D &amp; Événements</h2>
+            <p>
+              Découvrez le rendu réel de ce que je produis : avatars IA, publicités animées pour
+              TikTok, démonstration de jeu vidéo et automatisation sur PC.
+            </p>
+          </div>
+
+          <div class="filter-bar" id="video-filters" role="tablist" aria-label="Filtrer les vidéos">
+            <button type="button" class="filter-btn is-active" data-vfilter="all">Toutes</button>
+            <button type="button" class="filter-btn" data-vfilter="Jeu Vidéo">Jeu Vidéo</button>
+            <button type="button" class="filter-btn" data-vfilter="Automatisation IA">Automatisation IA</button>
+            <button type="button" class="filter-btn" data-vfilter="Avatar IA">Avatar IA</button>
+            <button type="button" class="filter-btn" data-vfilter="Storytime 2D">Storytime 2D</button>
+            <button type="button" class="filter-btn" data-vfilter="Motion">Motion</button>
+            <button type="button" class="filter-btn" data-vfilter="Événementiel">Événementiel</button>
+          </div>
+        </div>
+
+        <div class="ai-spotlight glass-card">
+          <div class="ai-spotlight-copy">
+            <span class="pill pill-amber">Cas client · Secret des Glaces</span>
+            <h3>Comment l'IA aide une marque à vendre sans tournage quotidien</h3>
+            <p>
+              Pour <strong>Secret des Glaces</strong>, j'ai conçu une série de vidéos courtes avec
+              une présentatrice virtuelle (<strong>Léa</strong>) et des histoires animées qui
+              répondent aux blocages des acheteurs et invitent à commenter <em>« Écris GLACE »</em>
+              pour profiter de l'offre avec le code <code>ICEPROFIT</code>.
+            </p>
+          </div>
+          <div class="ai-spotlight-links">
+            <a class="btn btn-primary" href="#contact">Je veux des vidéos similaires</a>
+            <a class="btn btn-secondary" href="https://secretdesglacesprenium.netlify.app/" target="_blank" rel="noopener noreferrer">
+              Voir la page du projet
             </a>
           </div>
+        </div>
+
+        <div class="video-reel-grid" id="video-reel-grid"></div>
+      </div>
+    </section>
+
+    <!-- ESPACE DÉMONSTRATIONS -->
+    <section id="demos" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Aperçus en action</span>
+          <h2>Démonstrations d'applications, de jeu et d'IA</h2>
+          <p>
+            Regardez directement le prototype du jeu <strong>Nambara</strong>, le pilotage IA sur
+            PC en accéléré et l'avancement de <strong>LoyerFacile</strong>.
+          </p>
+        </div>
+
+        <div class="demos-grid" id="demos-grid"></div>
+      </div>
+    </section>
+
+    <!-- OUTILS & DÉMARCHE DE TRAVAIL -->
+    <section id="outils" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Comment je travaille</span>
+          <h2>Une méthode simple, du premier échange au résultat final</h2>
+          <p>Des outils modernes choisis pour leur efficacité, et une manière claire d'avancer étape par étape.</p>
+        </div>
+
+        <div class="tools-grid" id="tools-grid"></div>
+
+        <div class="workflow-strip" id="workflow-strip"></div>
+      </div>
+    </section>
+
+    <!-- INITIATION PRATIQUE À L'IA -->
+    <section id="initiation-ia" class="section">
+      <div class="container">
+        <div class="glass-card initiation-card">
+          <div class="initiation-copy">
+            <span class="section-kicker">Accompagnement débutants</span>
+            <h2>Initiation pratique à l'intelligence artificielle</h2>
+            <p>
+              Vous voulez comprendre et utiliser l'IA dans votre activité sans jargon compliqué ?
+              Parce que j'utilise ces outils tous les jours dans mes propres créations, je sais les
+              expliquer simplement à des débutants pour qu'ils obtiennent vite des résultats utiles.
+            </p>
+            <p class="muted">
+              Je reste toujours transparent : je ne me présente pas comme un formateur diplômé avec
+              une longue carrière d'enseignant, mais comme un praticien qui montre concrètement
+              comment faire étape par étape.
+            </p>
+            <div style="margin-top:1.1rem;">
+              <a class="btn btn-primary" href="#contact">Demander une initiation pratique</a>
+            </div>
+          </div>
+          <ul class="initiation-points">
+            <li>
+              <strong>Apprendre sur des cas concrets</strong>
+              <span>Créer vos premiers visuels, textes ou courtes vidéos promotionnelles dès la prise en main.</span>
+            </li>
+            <li>
+              <strong>Choisir les bons outils</strong>
+              <span>Savoir quel outil utiliser selon votre besoin sans perdre de temps ni d'argent.</span>
+            </li>
+            <li>
+              <strong>Garder le contrôle</strong>
+              <span>Apprendre à relire, ajuster et améliorer ce que génère l'IA pour un rendu professionnel.</span>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- Contact -->
+    <!-- CONTACT -->
     <section id="contact" class="section section-alt">
       <div class="container">
-        <div class="section-heading">
-          <p class="section-kicker">Échanges et opportunités</p>
-          <h2>Contact</h2>
+        <div class="section-head">
+          <span class="section-kicker">Passons à votre projet</span>
+          <h2>Me contacter</h2>
+          <p>Un besoin en vidéos IA, un site web, une application ou une initiation pratique ? Écrivez-moi directement et discutons de ce que vous voulez lancer.</p>
         </div>
 
-        <div class="contact-grid">
-          <a class="card contact-card" href="mailto:bryangokou@gmail.com">
-            <span class="contact-label">Email</span>
-            <span class="contact-value">bryangokou@gmail.com</span>
-            <span class="contact-hint">Envoyer un message</span>
-          </a>
+        <div class="contact-layout">
+          <div class="contact-cards">
+            <a class="glass-card contact-item" href="https://wa.me/2290195791136" target="_blank" rel="noopener noreferrer">
+              <span class="contact-label">WhatsApp (le plus rapide)</span>
+              <strong class="contact-value">+229 01 95 79 11 36</strong>
+              <span class="contact-hint">Démarrer une discussion maintenant</span>
+            </a>
 
-          <a
-            class="card contact-card"
-            href="https://wa.me/2290195791136"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span class="contact-label">Téléphone / WhatsApp</span>
-            <span class="contact-value">+229 01 95 79 11 36</span>
-            <span class="contact-hint">Ouvrir la discussion WhatsApp</span>
-          </a>
+            <a class="glass-card contact-item" href="mailto:bryangokou@gmail.com">
+              <span class="contact-label">Email direct</span>
+              <strong class="contact-value">bryangokou@gmail.com</strong>
+              <span class="contact-hint">Envoyer un brief ou une demande</span>
+            </a>
 
-          <div class="card contact-card contact-static">
-            <span class="contact-label">Localisation</span>
-            <span class="contact-value">Bénin</span>
-            <span class="contact-hint">Disponible pour échanger à distance</span>
+            <a class="glass-card contact-item" href="https://github.com/bryangokou-ui" target="_blank" rel="noopener noreferrer">
+              <span class="contact-label">GitHub</span>
+              <strong class="contact-value">github.com/bryangokou-ui</strong>
+              <span class="contact-hint">Consulter mes projets publics</span>
+            </a>
+
+            <div class="glass-card contact-item contact-static">
+              <span class="contact-label">Localisation</span>
+              <strong class="contact-value">Parakou, Bénin</strong>
+              <span class="contact-hint">Disponible sur place et à distance</span>
+            </div>
           </div>
 
-          <div class="card contact-card contact-static" id="linkedin-card">
-            <span class="contact-label">LinkedIn</span>
-            <span class="contact-value" id="linkedin-value">À renseigner</span>
-            <span class="contact-hint">Configurable dans <code>script.js</code></span>
-          </div>
+          <form class="glass-card contact-form" id="whatsapp-form">
+            <h3>Décrire votre besoin en 30 secondes</h3>
+            <p class="muted">Votre message s'ouvrira directement dans WhatsApp pour obtenir une réponse rapide.</p>
+
+            <label class="field">
+              <span>Votre nom ou entreprise</span>
+              <input type="text" id="wa-name" placeholder="Ex : Aline · Boutique ou porteur de projet" required />
+            </label>
+
+            <label class="field">
+              <span>Ce dont vous avez besoin</span>
+              <select id="wa-subject">
+                <option value="Création de vidéos IA pour mon activité">Création de vidéos IA pour mon activité</option>
+                <option value="Création d'un site web ou d'une application">Création d'un site web ou d'une application</option>
+                <option value="Initiation pratique à l'IA pour débutant">Initiation pratique à l'IA pour débutant</option>
+                <option value="Montage vidéo / Événementiel">Montage vidéo / Événementiel</option>
+                <option value="Autre projet">Autre projet</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Votre message</span>
+              <textarea id="wa-message" rows="4" placeholder="Expliquez brièvement votre idée, votre activité ou votre objectif..." required></textarea>
+            </label>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Envoyer sur WhatsApp (+229 01 95 79 11 36)
+            </button>
+          </form>
         </div>
       </div>
     </section>
@@ -343,11 +415,40 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© <span id="current-year">2026</span> GOKOU Bryan Adonys — Portfolio personnel.</p>
-      <p class="footer-note">Site statique HTML/CSS/JS, conçu sans traceurs ni dépendances externes.</p>
+      <p>© <span id="footer-year">2026</span> GOKOU Bryan Adonys — Parakou, Bénin.</p>
+      <div class="footer-links">
+        <a href="assets/docs/CV_GOKOU_Bryan_Adonys.pdf" target="_blank" rel="noopener noreferrer">CV PDF</a>
+        <a href="https://wa.me/2290195791136" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="https://github.com/bryangokou-ui" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://chasseurdimage.netlify.app/" target="_blank" rel="noopener noreferrer">Chasseur d'Image</a>
+        <a href="https://secretdesglacesprenium.netlify.app/" target="_blank" rel="noopener noreferrer">Secret des Glaces</a>
+      </div>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <!-- MODAL FICHE PROJET DÉTAILLÉE -->
+  <div class="modal-backdrop" id="project-modal" hidden>
+    <div class="modal-dialog modal-project" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+      <button class="modal-close" type="button" data-close-modal aria-label="Fermer la fiche">✕</button>
+      <div id="project-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX VIDÉO -->
+  <div class="modal-backdrop" id="video-modal" hidden>
+    <div class="modal-dialog modal-video" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
+      <button class="modal-close" type="button" data-close-video aria-label="Fermer la vidéo">✕</button>
+      <div class="video-modal-head">
+        <span class="pill pill-amber" id="video-modal-tag"></span>
+        <h3 id="video-modal-title"></h3>
+      </div>
+      <div class="video-player-wrap">
+        <video id="video-modal-player" controls playsinline preload="metadata"></video>
+      </div>
+    </div>
+  </div>
+
+  <script src="data/projects.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
